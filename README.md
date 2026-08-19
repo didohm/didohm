@@ -32,7 +32,7 @@
   <img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
 </a>
 &nbsp;
-<a href="https://didohm.qzz.io" target="_blank">
+<a href="https://dido.framer.ai" target="_blank">
   <img src="https://img.shields.io/badge/Portfolio-%236E40C9.svg?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
 </a>
 &nbsp;
@@ -321,7 +321,7 @@ class BoumedienHimich:
   <img src="https://img.shields.io/badge/Send%20Me%20a%20Message-%236E40C9?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Me"/>
 </a>
 &nbsp;
-<a href="https://didohm.qzz.io">
+<a href="https://dido.framer.ai">
   <img src="https://img.shields.io/badge/View%20Portfolio-%23181717?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
 </a>
 
