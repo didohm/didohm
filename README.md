@@ -175,11 +175,6 @@ Lightweight desktop utilities and systems tools in Rust, built for speed and rel
 
 [![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=didohm&bg_color=0D1117&color=A5B4FC&line=6E40C9&point=58A6FF&area=true&hide_border=true)](https://github.com/didohm)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/didohm/didohm/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/didohm/didohm/output/github-contribution-grid-snake.svg" />
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/didohm/didohm/output/github-contribution-grid-snake.svg" />
-</picture>
 
 </div>
 
